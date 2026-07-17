@@ -11,7 +11,7 @@ export default function BgRemoverPage() {
     const [error, setError] = useState("");
 
     const fileInputRef = useRef(null);
-    const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
+    const API_URL = process.env.NEXT_PUBLIC_API_URL || "https://removedor-de-fundo-back.onrender.com";
 
     // Função para lidar com a escolha da imagem
     const handleFileChange = (e) => {
